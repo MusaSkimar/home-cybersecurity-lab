@@ -41,7 +41,7 @@ within my own isolated cybersecurity lab.
 - [X] Connect Kali to Metasploitable
 - [X] Perform initial network scan
 - [X] Configure Ubuntu Server
-- [ ] Configure firewall
+- [X] Configure firewall
 - [ ] Document vulnerabilities
 - [ ] Document security remediation
 
