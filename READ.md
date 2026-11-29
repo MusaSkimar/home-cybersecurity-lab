@@ -37,7 +37,7 @@ within my own isolated cybersecurity lab.
 
 - [x] Install VMware
 - [x] Prepare Kali Linux
-- [ ] Configure isolated lab network
+- [X] Configure isolated lab network
 - [ ] Connect Kali to Metasploitable
 - [ ] Perform initial network scan
 - [ ] Configure Ubuntu Server
