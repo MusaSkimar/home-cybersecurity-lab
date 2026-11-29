@@ -39,7 +39,7 @@ within my own isolated cybersecurity lab.
 - [x] Prepare Kali Linux
 - [X] Configure isolated lab network
 - [X] Connect Kali to Metasploitable
-- [ ] Perform initial network scan
+- [X] Perform initial network scan
 - [ ] Configure Ubuntu Server
 - [ ] Configure firewall
 - [ ] Document vulnerabilities
