@@ -42,8 +42,8 @@ within my own isolated cybersecurity lab.
 - [X] Perform initial network scan
 - [X] Configure Ubuntu Server
 - [X] Configure firewall
-- [ ] Document vulnerabilities
-- [ ] Document security remediation
+- [X] Document vulnerabilities
+- [X] Document security remediation
 
 ## Disclaimer
 
